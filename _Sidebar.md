@@ -14,5 +14,5 @@
 
 - ### [BE Git & Github 컨벤션](https://summer-driver-168.notion.site/BE-840da94ec4d5495a8dbe1c7d34e7649f)
 
-- ### [Eslint & Prettier](https://github.com/gachimind/frontend/wiki/ESLint-Prettier-%EC%84%A4%EC%A0%95)
+- ### [Eslint & Prettier](https://github.com/gachimind/backend/wiki/Prettier-ESLint-%EC%84%A4%EC%A0%95)
 
