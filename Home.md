@@ -1,7 +1,7 @@
 <div align="center">
     <h1>
       <img src="https://user-images.githubusercontent.com/76927397/216833580-2b18ffb9-1172-4d04-9be2-8af16c389e87.svg" width="31"/>
-      &nbsp;GACHIMIND Frontend WIKI&nbsp;
+      &nbsp;GACHIMIND Backend WIKI&nbsp;
       <img src="https://user-images.githubusercontent.com/76927397/216833580-2b18ffb9-1172-4d04-9be2-8af16c389e87.svg" width="31"/></h1>
     <h4>개발자 면접을 게임으로 재밌고 쉽게 준비해요!</h4>
     <p>
