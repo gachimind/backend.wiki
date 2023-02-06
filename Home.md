@@ -10,11 +10,8 @@
     <a href="https://www.notion.so/54cfdfd05cd64f8c8e09ef1b471bc41c" target="_blank">가치마인드 팀 노션</a> &nbsp; &nbsp; |&nbsp; &nbsp; 
     <a href="" target="_blank">시연영상(준비중)</a> &nbsp; &nbsp; |&nbsp; &nbsp;
     <a href="https://www.figma.com/file/G3t7s1x1skqg8UPWzfHvHO/%ED%95%AD%ED%95%B499-E%EB%B0%98-2%EC%A1%B0?node-id=0%3A1&t=7JFV1T7g4C9qwIBy-0" target="_blank">Figma 디자인</a> &nbsp; &nbsp; |&nbsp; &nbsp;
-    <a href="https://github.com/gachimind/backend/wiki" target="_blank">Frontend 위키</a> &nbsp; &nbsp; |&nbsp; &nbsp;
-    <a href="https://63d2e9d06c097db66f843a4e-seszruxywo.chromatic.com" target="_blank">스토리북</a>
+    <a href="https://github.com/gachimind/backend/wiki" target="_blank">Backend 위키</a> &nbsp; &nbsp; |&nbsp; &nbsp;
     <br /><br />
-    <img src="https://github.com/gachimind/frontend/actions/workflows/prod.yml/badge.svg">&nbsp;
-    <img src="https://github.com/gachimind/frontend/actions/workflows/pr.yml/badge.svg"><br /><br />
     <img src="https://user-images.githubusercontent.com/76927397/216833354-793872ed-15e8-43ea-a68a-bd162fe5870f.jpg" width="600"/>
     <br /><br />
     <p>
