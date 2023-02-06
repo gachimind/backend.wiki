@@ -12,9 +12,7 @@
 
 - ### [팀 그라운드 룰](https://summer-driver-168.notion.site/9591d4d580474dddac2bf6002b92472f)
 
-- ### [Git & Github 컨벤션](https://summer-driver-168.notion.site/BE-840da94ec4d5495a8dbe1c7d34e7649f)
-
-- ### [FE Code 컨벤션]()
+- ### [BE Git & Github 컨벤션](https://summer-driver-168.notion.site/BE-840da94ec4d5495a8dbe1c7d34e7649f)
 
 - ### [Eslint & Prettier](https://github.com/gachimind/frontend/wiki/ESLint-Prettier-%EC%84%A4%EC%A0%95)
 
